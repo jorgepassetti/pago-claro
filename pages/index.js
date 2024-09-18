@@ -11,7 +11,7 @@ export default function Home() {
       <Layout>
         <Hero />
         <Feature />
-        <Feature2 />
+        {/* <Feature2 /> */}
         <Pricing />
       </Layout>
     </>
