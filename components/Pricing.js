@@ -30,8 +30,9 @@ const Pricing = () => {
               variants={scrollAnimation}
               className='leading-normal w-10/12 sm:w-7/12 lg:w-6/12 mx-auto my-2 text-center'
             >
-              Por solo 89 euros al mes, incluye todo lo que necesitas. Los
-              primeros 3 meses, gratis.
+              Por solo 89 euros al mes, incluye todo lo que necesitas.
+              <br />
+              <strong>Los&nbsp;primeros&nbsp;3&nbsp;meses, gratis.</strong>
             </motion.p>
           </ScrollAnimationWrapper>
           <div className='grid grid-flow-row sm:grid-flow-col grid-cols-1 sm:grid-cols-1 gap-4 lg:gap-12 py-8 lg:py-12 px-6 sm:px-0 lg:px-6'>

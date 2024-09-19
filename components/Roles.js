@@ -5,11 +5,10 @@ import getScrollAnimation from '../utils/getScrollAnimation';
 import ScrollAnimationWrapper from './Layout/ScrollAnimationWrapper';
 
 const features = [
-  'Envío de comunicados: A familias, sin depender de WhatsApp.',
-  'Chat directo: Docentes y familias en contacto sin confusiones.',
-  'Control de asistencia: Registro rápido y eficaz.',
-  'Compartir fotos y videos: De clases y eventos, todo en un solo lugar.',
-  'Gestión de alumnos: Datos organizados y accesibles.',
+  'Director: Control total sobre la academia, gestión de datos y comunicados.',
+  'Docente: Asistencia y comunicación directa con familias.',
+  'Familiar: Comunicación directa, sin intermediarios ni grupos innecesarios.',
+  'Alumno: Acceso a fotos, videos y material educativo.',
 ];
 
 const Roles = () => {
@@ -27,15 +26,16 @@ const Roles = () => {
             variants={scrollAnimation}
           >
             <h3 className='text-3xl lg:text-4xl font-medium leading-relaxed text-black-600'>
-              Comunicación centralizada y organización sencilla para tu academia
+              Una experiencia personalizada para cada usuario
             </h3>
-            <p className='my-2 text-black-500'>
-              Una app que se adapta a la identidad de tu institución
+            <p className='my-2 text-black-500 mb-8'>
+              Directores, docentes, familias y alumnos. Cada uno tiene su propio
+              acceso y control
             </p>
             <ul className='text-black-500 self-start list-inside ml-8'>
               {features.map((feature, index) => (
                 <motion.li
-                  className='relative circle-check custom-list'
+                  className='relative circle-check custom-list pb-3'
                   custom={{ duration: 2 + index }}
                   variants={scrollAnimation}
                   key={feature}

@@ -41,13 +41,13 @@ const Feature = () => {
             <h3 className='text-3xl lg:text-4xl font-medium leading-relaxed text-black-600'>
               Comunicación centralizada y organización sencilla para tu academia
             </h3>
-            <p className='my-2 text-black-500'>
+            <p className='my-2 text-black-500 mb-8'>
               Una app que se adapta a la identidad de tu institución
             </p>
             <ul className='text-black-500 self-start list-inside ml-8'>
               {features.map((feature, index) => (
                 <motion.li
-                  className='relative circle-check custom-list'
+                  className='relative circle-check custom-list pb-3'
                   custom={{ duration: 2 + index }}
                   variants={scrollAnimation}
                   key={feature}

@@ -1,7 +1,5 @@
 import React from 'react';
 import LogoVPN from '../../public/assets/Logo.svg';
-import Facebook from '../../public/assets/Icon/facebook.svg';
-import Twitter from '../../public/assets/Icon/twitter.svg';
 import Instagram from '../../public/assets/Icon/instagram.svg';
 const Footer = () => {
   return (
@@ -10,19 +8,20 @@ const Footer = () => {
         <div className='row-span-2 sm:col-span-4 col-start-1 col-end-4 sm:col-end-5 flex flex-col items-start '>
           <LogoVPN className='h-8 w-auto mb-6' />
           <p className='mb-4'>
-            <strong className='font-medium'>Academia Conectada </strong>es una
-            app personalizada para academias de arte e idiomas. Facilita la
-            comunicación con las familias, organiza asistencia, y comparte fotos
-            y videos con un diseño exclusivo para cada institución.
+            <strong className='font-medium'>Academia Conectada </strong> es tu
+            solución personalizada para la organización y comunicación de tu
+            academia.
           </p>
           <div className='flex w-full mt-2 mb-8 -mx-2'>
-            <div className='mx-2 bg-white-500 rounded-full items-center justify-center flex p-2 shadow-md'>
-              <Facebook className='h-6 w-6' />
-            </div>
-            <div className='mx-2 bg-white-500 rounded-full items-center justify-center flex p-2 shadow-md'>
-              <Twitter className='h-6 w-6' />
-            </div>
-            <div className='mx-2 bg-white-500 rounded-full items-center justify-center flex p-2 shadow-md'>
+            <div
+              onClick={() =>
+                window.open(
+                  'https://www.instagram.com/academia_conectada',
+                  '_blank',
+                )
+              }
+              className='mx-2 bg-white-500 rounded-full items-center justify-center flex p-2 shadow-md'
+            >
               <Instagram className='h-6 w-6' />
             </div>
           </div>
