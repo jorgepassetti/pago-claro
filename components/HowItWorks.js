@@ -33,6 +33,7 @@ const HowItWorks = () => {
               <div className='flex flex-col items-center text-center'>
                 <div className='flex-shrink-0'>
                   <img
+                    alt='App para academias'
                     src={'assets/Icon/customize.svg'}
                     className='h-12 w-12'
                   />
@@ -55,7 +56,11 @@ const HowItWorks = () => {
               <div className='flex flex-col items-center text-center'>
                 <div className='flex-shrink-0'>
                   {/* <UsersIcon className='h-12 w-12 text-indigo-600' /> */}
-                  <img src={'assets/Icon/users.svg'} className='h-12 w-12' />
+                  <img
+                    alt='App para academias'
+                    src={'assets/Icon/users.svg'}
+                    className='h-12 w-12'
+                  />
                 </div>
                 <h3 className='mt-4 text-xl font-medium text-gray-900'>
                   Configura los usuarios
@@ -75,7 +80,11 @@ const HowItWorks = () => {
               <div className='flex flex-col items-center text-center'>
                 <div className='flex-shrink-0'>
                   {/* <StartIcon className='h-12 w-12 text-indigo-600' /> */}
-                  <img src={'assets/Icon/start.svg'} className='h-12 w-12' />
+                  <img
+                    alt='App para academias'
+                    src={'assets/Icon/start.svg'}
+                    className='h-12 w-12'
+                  />
                 </div>
                 <h3 className='mt-4 text-xl font-medium text-gray-900'>
                   ¡Empieza a usarla!
