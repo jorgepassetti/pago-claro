@@ -1,12 +1,12 @@
 {
   "$schema": "https://json.schemastore.org/web-manifest-combined.json",
-  "name": "LaslesVPN",
-  "short_name": "LaslesVPN",
+  "name": "Academia Conectada",
+  "short_name": "Academia Conectada",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#FFFFFF",
   "theme_color": "#F53838",
-  "description": "LaslesVPN Best VPN For Privacy, Country and Cheapest.",
+  "description": "Academia Conectada es una app personalizada para academias de arte e idiomas. Facilita la comunicación con las familias, organiza asistencia, y comparte fotos y videos con un diseño exclusivo para cada institución.",
   "icons": [
     {
       "src": "/favicon/android-icon-36x36.png",

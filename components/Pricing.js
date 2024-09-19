@@ -7,6 +7,7 @@ import Maps from '../public/assets/HugeGlobal.svg';
 import { motion } from 'framer-motion';
 import getScrollAnimation from '../utils/getScrollAnimation';
 import ScrollAnimationWrapper from './Layout/ScrollAnimationWrapper';
+import { openWhatsApp } from '../utils/navigateToWhatsap';
 
 const Pricing = () => {
   const scrollAnimation = useMemo(() => getScrollAnimation(), []);
@@ -121,7 +122,15 @@ const Pricing = () => {
                   <p className='text-2xl text-black-600 text-center mb-4 '>
                     € 89 <span className='text-black-500'>/ mes</span>
                   </p>
-                  <ButtonOutline>Solicita tu prueba gratuita</ButtonOutline>
+                  <ButtonOutline
+                    onClick={() =>
+                      openWhatsApp(
+                        'Hola, me gustaria solicitar una prueba gratuita',
+                      )
+                    }
+                  >
+                    Solicita tu prueba gratuita
+                  </ButtonOutline>
                 </div>
               </motion.div>
             </ScrollAnimationWrapper>
@@ -210,7 +219,13 @@ const Pricing = () => {
                     presentación personalizada
                   </p>
                 </div>
-                <ButtonPrimary>Solicitar demo gratuita</ButtonPrimary>
+                <ButtonPrimary
+                  onClick={() =>
+                    openWhatsApp('Hola, me gustaria solicitar demo gratuita')
+                  }
+                >
+                  Solicitar demo gratuita
+                </ButtonPrimary>
               </div>
               <div
                 className='absolute bg-black-600 opacity-5 w-11/12 roudned-lg h-60 sm:h-56 top-0 mt-8 mx-auto left-0 right-0'

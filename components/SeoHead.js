@@ -1,21 +1,17 @@
-import Head from "next/head";
-import { useRouter } from "next/router";
-
+import Head from 'next/head';
+import { useRouter } from 'next/router';
 
 // Default value for some meta data
 const defaultMeta = {
-  title: 'LaslesVPN',
-  siteName: 'LaslesVPN',
+  title: 'Academia Conectada - Tu app personalizada para academias',
+  siteName: 'Academia Conectada',
   description:
-    'Landing page VPN LaslesVPN Best VPN For Privacy, Country and Cheapest',
-  // change base url of your web (without '/' at the end)
-  url: 'https://next-landing-vpn.vercel.app',
+    'Academia Conectada es una app personalizada para academias de arte e idiomas. Facilita la comunicación con las familias, organiza asistencia, y comparte fotos y videos con un diseño exclusivo para cada institución.',
+  url: 'https://academia-conectada.com', // Cambia a tu URL real
   type: 'website',
   robots: 'follow, index',
-  // change with url of your image (recommended dimension = 1.91:1)
-  // used in twitter, facebook, etc. card when link copied in tweet/status 
-  image: 'https://next-landing-vpn.vercel.app/assets/card-image.png',
-  author: 'Lorem Ipsum'
+  image: 'https://academia-conectada.com/assets/landing-image.png', // Cambia a la URL de la imagen que usarás
+  author: 'Academia Conectada',
 };
 
 /**
@@ -39,7 +35,7 @@ const SeoHead = (props) => {
   const router = useRouter();
   const meta = {
     ...defaultMeta,
-    ...props
+    ...props,
   };
 
   // Use siteName if there is templateTitle
@@ -75,11 +71,7 @@ const SeoHead = (props) => {
             property='og:publish_date'
             content={meta.date}
           />
-          <meta
-            name='author'
-            property='article:author'
-            content={meta.author}
-          />
+          <meta name='author' property='article:author' content={meta.author} />
         </>
       )}
       {/* Favicons */}

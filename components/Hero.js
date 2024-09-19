@@ -4,6 +4,7 @@ import ButtonPrimary from './misc/ButtonPrimary';
 import { motion } from 'framer-motion';
 import getScrollAnimation from '../utils/getScrollAnimation';
 import ScrollAnimationWrapper from './Layout/ScrollAnimationWrapper';
+import { openWhatsApp } from '../utils/navigateToWhatsap';
 
 const Hero = ({
   listUser = [
@@ -41,7 +42,15 @@ const Hero = ({
               Facilita la comunicación, organiza tus clases y conecta a las
               familias con tu propia app
             </p>
-            <ButtonPrimary>Prueba gratis durante 3 meses</ButtonPrimary>
+            <ButtonPrimary
+              onClick={() =>
+                openWhatsApp(
+                  'Hola, me gustaria solicitar una prueba gratuita durante 3 meses',
+                )
+              }
+            >
+              Prueba gratis durante 3 meses
+            </ButtonPrimary>
           </div>
           <div className='flex w-full'>
             <motion.div className='h-full w-full' variants={scrollAnimation}>
