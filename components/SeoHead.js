@@ -3,33 +3,19 @@ import { useRouter } from 'next/router';
 
 // Default value for some meta data
 const defaultMeta = {
-  title: 'Academia Conectada - Tu app personalizada para academias',
-  siteName: 'Academia Conectada',
+  title: 'PagoClaro – Automatizá los pagos de tu academia, jardín o alquiler',
+  siteName: 'PagoClaro',
   description:
-    'Academia Conectada es una app personalizada para academias de arte e idiomas. Facilita la comunicación con las familias, organiza asistencia, y comparte fotos y videos con un diseño exclusivo para cada institución.',
-  url: 'https://academia-conectada.com', // Cambia a tu URL real
+    'Olvidate de perseguir pagos. Con PagoClaro envías recordatorios automáticos por WhatsApp, recibís comprobantes y controlás quién está al día. Solo pagás 1% por cobro recibido. Sin costo fijo.',
+  url: 'https://pagoclaro.com.ar', // ← ¡reemplaza con tu dominio real!
   type: 'website',
   robots: 'follow, index',
-  image: 'https://academia-conectada.com/assets/landing-image.png', // Cambia a la URL de la imagen que usarás
-  author: 'Academia Conectada',
+  image: 'https://pagoclaro.com/og-pagoClaro.jpg', // ← imagen OG optimizada (1200x630 px)
+  author: 'PagoClaro',
 };
 
 /**
  * Next Head component populated with necessary SEO tags and title
- * props field used:
- * - title
- * - siteName
- * - description
- * - url
- * - type
- * - robots
- * - image
- * - date
- * - author
- * - templateTitle
- * all field are optional (default value defined on defaultMeta)
- * @example
- * <SeoHead title="Page's Title" />
  */
 const SeoHead = (props) => {
   const router = useRouter();
@@ -38,8 +24,6 @@ const SeoHead = (props) => {
     ...props,
   };
 
-  // Use siteName if there is templateTitle
-  // but show full title if there is none
   meta.title = props.templateTitle
     ? `${props.templateTitle} | ${meta.siteName}`
     : meta.title;
@@ -48,7 +32,7 @@ const SeoHead = (props) => {
     <Head>
       <title>{meta.title}</title>
       <meta name='robots' content={meta.robots} />
-      <meta content={meta.description} name='description' />
+      <meta name='description' content={meta.description} />
       <meta property='og:url' content={`${meta.url}${router.asPath}`} />
       <link rel='canonical' href={`${meta.url}${router.asPath}`} />
       {/* Open Graph */}
@@ -56,22 +40,20 @@ const SeoHead = (props) => {
       <meta property='og:site_name' content={meta.siteName} />
       <meta property='og:description' content={meta.description} />
       <meta property='og:title' content={meta.title} />
+      <meta property='og:image' content={meta.image} />
       <meta name='image' property='og:image' content={meta.image} />
       {/* Twitter */}
       <meta name='twitter:card' content='summary_large_image' />
-      <meta name='twitter:site' content='@F2aldi' />
       <meta name='twitter:title' content={meta.title} />
       <meta name='twitter:description' content={meta.description} />
       <meta name='twitter:image' content={meta.image} />
+      {/* Optional: cambia @F2aldi por tu handle real si lo usas */}
+      <meta name='twitter:site' content='@pagoclaro' />
       {meta.date && (
         <>
           <meta property='article:published_time' content={meta.date} />
-          <meta
-            name='publish_date'
-            property='og:publish_date'
-            content={meta.date}
-          />
-          <meta name='author' property='article:author' content={meta.author} />
+          <meta property='og:publish_date' content={meta.date} />
+          <meta property='article:author' content={meta.author} />
         </>
       )}
       {/* Favicons */}
@@ -79,18 +61,18 @@ const SeoHead = (props) => {
         <link key={linkProps.href} {...linkProps} />
       ))}
       {/* Windows 8 app icon */}
-      <meta name='msapplication-TileColor' content='#F53838' />
+      <meta name='msapplication-TileColor' content='#FF6B35' />
       <meta
         name='msapplication-TileImage'
         content='/favicon/ms-icon-144x144.png'
       />
-      {/* Accent color on supported browser */}
-      <meta name='theme-color' content='#F53838' />
+      {/* Accent color (usamos un naranja cálido que combina con "claro" y confianza) */}
+      <meta name='theme-color' content='#FF6B35' />
     </Head>
   );
 };
 
-// Favicons, other icons, and manifest definition
+// Favicons (sin cambios, sigue igual)
 const favicons = [
   {
     rel: 'apple-touch-icon',
@@ -140,12 +122,9 @@ const favicons = [
   {
     rel: 'mask-icon',
     href: '/favicon/safari-pinned-tab.svg',
-    color: '#F59A9A',
+    color: '#FF6B35',
   },
-  {
-    rel: 'icon',
-    href: '/favicon/favicon.ico',
-  },
+  { rel: 'icon', href: '/favicon/favicon.ico' },
   {
     rel: 'icon',
     type: 'image/png',
@@ -170,10 +149,7 @@ const favicons = [
     sizes: '192x192',
     href: '/favicon/android-icon-192x192.png',
   },
-  {
-    rel: 'manifest',
-    href: '/site.webmanifest',
-  },
+  { rel: 'manifest', href: '/site.webmanifest' },
 ];
 
 export default SeoHead;

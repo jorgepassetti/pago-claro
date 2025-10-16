@@ -2,10 +2,6 @@ import React, { useMemo } from 'react';
 import { motion } from 'framer-motion';
 import getScrollAnimation from '../utils/getScrollAnimation';
 import ScrollAnimationWrapper from './Layout/ScrollAnimationWrapper';
-//import mockupImage from '../assets/mockup.png'; // Replace with your actual mockup image path
-// import { ReactComponent as CustomizeIcon } from '../assets/Icon/customize.svg'; // Replace with your actual SVG paths
-// import { ReactComponent as UsersIcon } from '../assets/Icon/users.svg';
-// import { ReactComponent as StartIcon } from '../assets/Icon/start.svg';
 
 const HowItWorks = () => {
   const scrollAnimation = useMemo(() => getScrollAnimation(), []);
@@ -16,10 +12,10 @@ const HowItWorks = () => {
         <div className='max-w-7xl mx-auto px-4 sm:px-6 lg:px-8'>
           {/* Main Title */}
           <h2 className='text-3xl font-extrabold text-gray-900 text-center'>
-            Fácil de implementar, más fácil de usar
+            Automatizá tus cobros en 3 pasos
           </h2>
           <p className='mt-4 text-lg text-center'>
-            En 3 pasos tu academia tendrá su app personalizada
+            Sin instalar apps, sin complicaciones. Todo por WhatsApp.
           </p>
 
           {/* Steps */}
@@ -33,16 +29,16 @@ const HowItWorks = () => {
               <div className='flex flex-col items-center text-center'>
                 <div className='flex-shrink-0'>
                   <img
-                    alt='App para academias'
-                    src={'assets/Icon/customize.svg'}
+                    alt='Configura tus planes'
+                    src={'/assets/Icon/customize.svg'}
                     className='h-12 w-12'
                   />
                 </div>
                 <h3 className='mt-4 text-xl font-medium text-gray-900'>
-                  Personaliza tu app
+                  Define tus planes
                 </h3>
-                <p className='mt-2 text-base '>
-                  Cargamos tu logo, colores y datos.
+                <p className='mt-2 text-base'>
+                  Monto mensual, conceptos extras y fechas de vencimiento.
                 </p>
               </div>
             </motion.div>
@@ -55,18 +51,17 @@ const HowItWorks = () => {
             >
               <div className='flex flex-col items-center text-center'>
                 <div className='flex-shrink-0'>
-                  {/* <UsersIcon className='h-12 w-12 text-indigo-600' /> */}
                   <img
-                    alt='App para academias'
-                    src={'assets/Icon/users.svg'}
+                    alt='Invita a tus clientes'
+                    src={'/assets/Icon/users.svg'}
                     className='h-12 w-12'
                   />
                 </div>
                 <h3 className='mt-4 text-xl font-medium text-gray-900'>
-                  Configura los usuarios
+                  Invita a tus clientes
                 </h3>
-                <p className='mt-2 text-base '>
-                  Añade docentes, alumnos y familias.
+                <p className='mt-2 text-base'>
+                  Padres, inquilinos o alumnos reciben un enlace por WhatsApp.
                 </p>
               </div>
             </motion.div>
@@ -79,30 +74,29 @@ const HowItWorks = () => {
             >
               <div className='flex flex-col items-center text-center'>
                 <div className='flex-shrink-0'>
-                  {/* <StartIcon className='h-12 w-12 text-indigo-600' /> */}
                   <img
-                    alt='App para academias'
-                    src={'assets/Icon/start.svg'}
+                    alt='Cobrá sin esfuerzo'
+                    src={'/assets/Icon/start.svg'}
                     className='h-12 w-12'
                   />
                 </div>
                 <h3 className='mt-4 text-xl font-medium text-gray-900'>
-                  ¡Empieza a usarla!
+                  Cobrá sin esfuerzo
                 </h3>
                 <p className='mt-2 text-base'>
-                  Comunícate, organiza y comparte desde el primer día.
+                  Recordatorios automáticos, comprobantes y panel en tiempo
+                  real.
                 </p>
               </div>
             </motion.div>
           </div>
 
-          {/* Mockup Image */}
-          <div className='mt-16 flex justify-center'>
-            {/* <img
-            src={mockupImage}
-            alt='Mockup del proceso paso a paso'
-            className='w-full max-w-4xl rounded-lg shadow-lg'
-          /> */}
+          {/* Call to action */}
+          <div className='mt-12 text-center'>
+            <p className='text-gray-600'>
+              <strong>Solo pagás el 1% por cada pago recibido.</strong> Sin
+              costo fijo.
+            </p>
           </div>
         </div>
       </ScrollAnimationWrapper>
