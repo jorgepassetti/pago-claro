@@ -1,40 +1,85 @@
-# [Tailwind VPN Landingpage](https://next-landing-vpn.vercel.app/) - Free Landingpage Template Apps
+<div align="center">
 
-Tailwind VPN Landingpage is an open source, apps landing page template for [Tailwind CSS](https://tailwindcss.com/) and[ NextJS](nextjs.org/) coded by [Faldi](twitter.com/f2aldi) and design from [Didi](https://twitter.com/didiikurniawann).
+# PagoClaro
 
-![Landing Page](./landingpage.png)
+**Stop chasing payments.**
 
-## Getting Started
+Marketing site for PagoClaro — a payment-collection tool for small businesses that sends
+WhatsApp reminders, collects receipts instantly, and shows you at a glance who has paid and who hasn't.
 
-Choose one of the following options to get started:
+[**→ Live site**](https://pago-claro.vercel.app)
 
-- [Download the latest release](https://github.com/naufaldi/next-landing-vpn/archive/main.zip)
-- Clone the repo: `git clone https://github.com/naufaldi/next-landing-vpn.git`
-- Fork the repo
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![License](https://img.shields.io/badge/license-MIT-blue?style=flat-square)
 
-## About the Template
+![PagoClaro landing page](./landingpage.png)
 
-- Template building using NextJS Version 10
-- Tailwind v2.0
+</div>
 
-## Feature Template
+---
 
-- Using [NextJS Image](https://nextjs.org/docs/api-reference/next/image) for Image Optimization
-- Slider using [React Slick](https://react-slick.neostack.com/docs/api)
-- Smooth Scrolling and Active menu using [React Scroll](https://www.npmjs.com/package/react-scroll)
+## What PagoClaro solves
 
-## Bugs and Issues
+Kindergartens, landlords and small service businesses in Argentina still track payments in a WhatsApp group and a spreadsheet. Someone has to remember who owes what, chase them one by one, and squint at a photo of a bank transfer to confirm it arrived.
 
-Have a bug or an issue with this template? [Open a new issue](https://github.com/naufaldi/next-landing-vpn/issues/new) here on GitHub.
+PagoClaro puts that on rails:
 
-## Creator
+| Role | What they get |
+|---|---|
+| **Business owner** | Sees who paid and who didn't; sends reminders in one click |
+| **Parent / tenant** | Gets a WhatsApp reminder, uploads the receipt on the spot |
+| **Accountant / assistant** | Income and overdue reports without living inside Excel |
 
-[Tailwind VPN Landingpage](https://next-landing-vpn.vercel.app/) was coded and modified by and is maintained by **[me](https://github.com/naufaldi/)**, and dekstop design by [Didi Kurniawan](https://twitter.com/didiikurniawann)
+This repository is the public landing page: positioning, how it works, pricing, and a WhatsApp CTA that opens a pre-filled conversation.
 
-## Copyright and License
+---
 
-Code released under the MIT license.
+## Built with
 
-## To Do List Add Feature
+- **Next.js** with the pages router
+- **Tailwind CSS** for styling
+- **Framer Motion** + a custom `ScrollAnimationWrapper` for scroll-triggered reveals
+- **next/image** for image optimization
+- **react-scroll** for smooth anchor navigation and active-section highlighting
+- **GitHub Actions** running tests on every push
+- Deployed on **Vercel**
 
-- [ ] Animation using Framer Motion
+## Structure
+
+```
+components/
+├── Layout/     Header, Footer, scroll-animation wrapper
+├── Hero.js     Headline, social proof counters, primary CTA
+├── Feature.js  Product capabilities
+├── HowItWorks.js
+├── Roles.js    Value proposition per user type
+├── Pricing.js
+├── Testimoni.js
+└── SeoHead.js  Meta tags and Open Graph
+pages/
+└── index.js    Single-page composition
+```
+
+## Run it locally
+
+```bash
+git clone https://github.com/jorgepassetti/pago-claro.git
+cd pago-claro
+npm install
+npm run dev
+```
+
+Open http://localhost:3000.
+
+---
+
+## Credits
+
+The initial layout was adapted from the open-source [next-landing-vpn](https://github.com/naufaldi/next-landing-vpn) template by [Faldi](https://github.com/naufaldi), then rewritten for PagoClaro's content, structure and flows. Released under the MIT license.
+
+<div align="center">
+Built by <a href="https://github.com/jorgepassetti">Jorge Passetti</a> · Córdoba, Argentina
+</div>
